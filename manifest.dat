@@ -1,5 +1,9 @@
 {
   "version": 9,
+  "world": {
+    "id": "wrld_x",
+    "name": "Sudoku Academy"
+  },
   "careerStages": 250,
   "totalPuzzles": 30000,
   "difficulties": [
